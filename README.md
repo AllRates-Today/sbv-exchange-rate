@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-28 by State Bank of Vietnam — 42 rates. Updated 2026-11-28.</summary>
+<summary>Table as text: published 2026-11-30 by State Bank of Vietnam — 42 rates. Updated 2026-11-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -76,7 +76,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | TRY | VND | reference | 506.82 |
 | TWD | VND | reference | 778.74 |
 | USD | VND | buy | 25500 |
-| USD | VND | reference | 25687 |
+| USD | VND | reference | 25682 |
 | USD | VND | sell | 26921 |
 
 </details>
