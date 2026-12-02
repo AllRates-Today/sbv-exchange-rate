@@ -32,35 +32,35 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-30 by State Bank of Vietnam — 42 rates. Updated 2026-11-30.</summary>
+<summary>Table as text: published 2026-12-02 by State Bank of Vietnam — 42 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | VND | reference | 6992.05 |
-| AUD | VND | buy | 16194 |
+| AUD | VND | buy | 16160 |
 | AUD | VND | reference | 16955.84 |
-| AUD | VND | sell | 17898 |
+| AUD | VND | sell | 17861 |
 | BRL | VND | reference | 4350.31 |
-| CAD | VND | buy | 17124 |
+| CAD | VND | buy | 17109 |
 | CAD | VND | reference | 17990.05 |
-| CAD | VND | sell | 18927 |
-| CHF | VND | buy | 29226 |
+| CAD | VND | sell | 18910 |
+| CHF | VND | buy | 28813 |
 | CHF | VND | reference | 30701.82 |
-| CHF | VND | sell | 32303 |
+| CHF | VND | sell | 31846 |
 | CNY | VND | reference | 3850.1 |
 | DKK | VND | reference | 3760.62 |
-| EUR | VND | buy | 26750 |
+| EUR | VND | buy | 26504 |
 | EUR | VND | reference | 28103.1 |
-| EUR | VND | sell | 29566 |
-| GBP | VND | buy | 31959 |
+| EUR | VND | sell | 29294 |
+| GBP | VND | buy | 31779 |
 | GBP | VND | reference | 33611.24 |
-| GBP | VND | sell | 35323 |
+| GBP | VND | sell | 35124 |
 | HKD | VND | reference | 3274.76 |
 | IDR | VND | reference | 1.4 |
 | INR | VND | reference | 277.27 |
-| JPY | VND | buy | 153 |
+| JPY | VND | buy | 152 |
 | JPY | VND | reference | 161.22 |
-| JPY | VND | sell | 169 |
+| JPY | VND | sell | 168 |
 | KHR | VND | reference | 6.3 |
 | KRW | VND | reference | 19.1 |
 | LAK | VND | reference | 1.14 |
@@ -76,8 +76,8 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | TRY | VND | reference | 506.82 |
 | TWD | VND | reference | 778.74 |
 | USD | VND | buy | 25500 |
-| USD | VND | reference | 25682 |
-| USD | VND | sell | 26921 |
+| USD | VND | reference | 25700 |
+| USD | VND | sell | 26935 |
 
 </details>
 
