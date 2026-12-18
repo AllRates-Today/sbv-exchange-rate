@@ -32,52 +32,52 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-17 by State Bank of Vietnam — 42 rates. Updated 2026-12-17.</summary>
+<summary>Table as text: published 2026-12-18 by State Bank of Vietnam — 42 rates. Updated 2026-12-18.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | VND | reference | 6996.32 |
-| AUD | VND | buy | 15643 |
-| AUD | VND | reference | 16934.92 |
-| AUD | VND | sell | 17290 |
-| BRL | VND | reference | 4499.27 |
-| CAD | VND | buy | 16879 |
-| CAD | VND | reference | 18038.47 |
-| CAD | VND | sell | 18656 |
-| CHF | VND | buy | 28000 |
-| CHF | VND | reference | 30040.92 |
-| CHF | VND | sell | 30947 |
-| CNY | VND | reference | 3849.35 |
-| DKK | VND | reference | 3736.33 |
-| EUR | VND | buy | 26083 |
-| EUR | VND | reference | 27919.1 |
-| EUR | VND | sell | 28828 |
-| GBP | VND | buy | 31175 |
-| GBP | VND | reference | 33451.02 |
-| GBP | VND | sell | 34457 |
-| HKD | VND | reference | 3280.94 |
+| AED | VND | reference | 6999.86 |
+| AUD | VND | buy | 15770 |
+| AUD | VND | reference | 16521.89 |
+| AUD | VND | sell | 17430 |
+| BRL | VND | reference | 4443.73 |
+| CAD | VND | buy | 16944 |
+| CAD | VND | reference | 17802.63 |
+| CAD | VND | sell | 18727 |
+| CHF | VND | buy | 28219 |
+| CHF | VND | reference | 29548.28 |
+| CHF | VND | sell | 31189 |
+| CNY | VND | reference | 3831.55 |
+| DKK | VND | reference | 3694.49 |
+| EUR | VND | buy | 26240 |
+| EUR | VND | reference | 27614.46 |
+| EUR | VND | sell | 29002 |
+| GBP | VND | buy | 31278 |
+| GBP | VND | reference | 32958.94 |
+| GBP | VND | sell | 34570 |
+| HKD | VND | reference | 3281.8 |
 | IDR | VND | reference | 1.4 |
-| INR | VND | reference | 277.68 |
-| JPY | VND | buy | 151 |
-| JPY | VND | reference | 159.65 |
+| INR | VND | reference | 279.25 |
+| JPY | VND | buy | 152 |
+| JPY | VND | reference | 158.75 |
 | JPY | VND | sell | 167 |
-| KHR | VND | reference | 6.31 |
-| KRW | VND | reference | 19.48 |
+| KHR | VND | reference | 6.32 |
+| KRW | VND | reference | 19.03 |
 | LAK | VND | reference | 1.14 |
-| MOP | VND | reference | 3185.47 |
-| MYR | VND | reference | 6207.78 |
-| NOK | VND | reference | 2606.52 |
-| NZD | VND | reference | 13972.4 |
-| PLN | VND | reference | 6270.04 |
-| RUB | VND | reference | 310.71 |
-| SEK | VND | reference | 2484.1 |
-| SGD | VND | reference | 19868.54 |
-| THB | VND | reference | 759.5 |
-| TRY | VND | reference | 503.25 |
-| TWD | VND | reference | 778.94 |
+| MOP | VND | reference | 3185.9 |
+| MYR | VND | reference | 6155.89 |
+| NOK | VND | reference | 2544.19 |
+| NZD | VND | reference | 13750.67 |
+| PLN | VND | reference | 6198.64 |
+| RUB | VND | reference | 309.74 |
+| SEK | VND | reference | 2435.94 |
+| SGD | VND | reference | 19753.34 |
+| THB | VND | reference | 756.53 |
+| TRY | VND | reference | 501.47 |
+| TWD | VND | reference | 776.55 |
 | USD | VND | buy | 25500 |
-| USD | VND | reference | 25717 |
-| USD | VND | sell | 26952 |
+| USD | VND | reference | 25725 |
+| USD | VND | sell | 26961 |
 
 </details>
 
