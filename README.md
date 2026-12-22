@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-21 by State Bank of Vietnam — 42 rates. Updated 2026-12-21.</summary>
+<summary>Table as text: published 2026-12-22 by State Bank of Vietnam — 42 rates. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | VND | reference | 6999.86 |
-| AUD | VND | buy | 15770 |
+| AUD | VND | buy | 15870 |
 | AUD | VND | reference | 16521.89 |
-| AUD | VND | sell | 17430 |
+| AUD | VND | sell | 17540 |
 | BRL | VND | reference | 4443.73 |
-| CAD | VND | buy | 16944 |
+| CAD | VND | buy | 17013 |
 | CAD | VND | reference | 17802.63 |
-| CAD | VND | sell | 18727 |
-| CHF | VND | buy | 28219 |
+| CAD | VND | sell | 18804 |
+| CHF | VND | buy | 28222 |
 | CHF | VND | reference | 29548.28 |
-| CHF | VND | sell | 31189 |
+| CHF | VND | sell | 31193 |
 | CNY | VND | reference | 3831.55 |
 | DKK | VND | reference | 3694.49 |
-| EUR | VND | buy | 26240 |
+| EUR | VND | buy | 26149 |
 | EUR | VND | reference | 27614.46 |
-| EUR | VND | sell | 29002 |
-| GBP | VND | buy | 31278 |
+| EUR | VND | sell | 28901 |
+| GBP | VND | buy | 31223 |
 | GBP | VND | reference | 32958.94 |
-| GBP | VND | sell | 34570 |
+| GBP | VND | sell | 34510 |
 | HKD | VND | reference | 3281.8 |
 | IDR | VND | reference | 1.4 |
 | INR | VND | reference | 279.25 |
-| JPY | VND | buy | 152 |
+| JPY | VND | buy | 151 |
 | JPY | VND | reference | 158.75 |
 | JPY | VND | sell | 167 |
 | KHR | VND | reference | 6.32 |
@@ -76,8 +76,8 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | TRY | VND | reference | 501.47 |
 | TWD | VND | reference | 776.55 |
 | USD | VND | buy | 25500 |
-| USD | VND | reference | 25720 |
-| USD | VND | sell | 26961 |
+| USD | VND | reference | 25722 |
+| USD | VND | sell | 26958 |
 
 </details>
 
