@@ -32,35 +32,35 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-28 by State Bank of Vietnam — 42 rates. Updated 2026-12-28.</summary>
+<summary>Table as text: published 2026-12-29 by State Bank of Vietnam — 42 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | VND | reference | 7002.94 |
-| AUD | VND | buy | 15899 |
+| AUD | VND | buy | 15926 |
 | AUD | VND | reference | 16701.92 |
-| AUD | VND | sell | 17573 |
+| AUD | VND | sell | 17602 |
 | BRL | VND | reference | 4544.47 |
-| CAD | VND | buy | 17014 |
+| CAD | VND | buy | 17023 |
 | CAD | VND | reference | 17921.4 |
-| CAD | VND | sell | 18805 |
-| CHF | VND | buy | 28308 |
+| CAD | VND | sell | 18815 |
+| CHF | VND | buy | 28237 |
 | CHF | VND | reference | 29726.07 |
-| CHF | VND | sell | 31288 |
+| CHF | VND | sell | 31209 |
 | CNY | VND | reference | 3834.82 |
 | DKK | VND | reference | 3677.66 |
-| EUR | VND | buy | 26116 |
+| EUR | VND | buy | 26065 |
 | EUR | VND | reference | 27488.47 |
-| EUR | VND | sell | 28865 |
-| GBP | VND | buy | 31211 |
+| EUR | VND | sell | 28809 |
+| GBP | VND | buy | 31216 |
 | GBP | VND | reference | 32853.45 |
-| GBP | VND | sell | 34496 |
+| GBP | VND | sell | 34502 |
 | HKD | VND | reference | 3282.08 |
 | IDR | VND | reference | 1.4 |
 | INR | VND | reference | 277.49 |
-| JPY | VND | buy | 151 |
+| JPY | VND | buy | 150 |
 | JPY | VND | reference | 159.1 |
-| JPY | VND | sell | 167 |
+| JPY | VND | sell | 166 |
 | KHR | VND | reference | 6.32 |
 | KRW | VND | reference | 19.23 |
 | LAK | VND | reference | 1.14 |
@@ -76,8 +76,8 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | TRY | VND | reference | 499.55 |
 | TWD | VND | reference | 776.8 |
 | USD | VND | buy | 25500 |
-| USD | VND | reference | 25696 |
-| USD | VND | sell | 26930 |
+| USD | VND | reference | 25700 |
+| USD | VND | sell | 26935 |
 
 </details>
 
