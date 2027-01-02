@@ -32,7 +32,7 @@ The image is rendered live, so it follows the central bank's publications on npm
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-31 by State Bank of Vietnam — 42 rates. Updated 2026-12-31.</summary>
+<summary>Table as text: published 2027-01-02 by State Bank of Vietnam — 42 rates. Updated 2027-01-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
